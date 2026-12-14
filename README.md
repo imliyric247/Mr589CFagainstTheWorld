@@ -2,6 +2,8 @@
 
 **Standing** — a world atlas of where developers stand.
 
+![Standing — a programmer's atlas](screenshots/app-builder-built.png)
+
 An interactive world map that lets you explore, country by country, how developers are doing around the globe: developers per thousand people, median salary, GitHub users per million, and a typical score for each country. Built to make the state of the world's builders visible at a glance — transparency, in map form.
 
 > Note: the country metrics currently in the app are an illustrative sample, not official statistics.
