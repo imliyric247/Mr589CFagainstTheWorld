@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Standing",
+      "hasCanvas": false,
+      "bodyTextLen": 3600,
+      "bodyTextHash": "4408c6395cc405f24ece9e35b91589c55e6484aab15b066d8feab682848da040",
+      "bodyTextPrefix": "A PROGRAMMER’S ATLAS Standing 68 Ahead of 66% worldwide Compare ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Standing",
+      "hasCanvas": false,
+      "bodyTextLen": 3600,
+      "bodyTextHash": "4408c6395cc405f24ece9e35b91589c55e6484aab15b066d8feab682848da040",
+      "bodyTextPrefix": "A PROGRAMMER’S ATLAS Standing 68 Ahead of 66% worldwide Compare ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
