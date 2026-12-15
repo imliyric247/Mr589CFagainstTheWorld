@@ -1,0 +1,15 @@
+# Security layers 2026-12-14: weekly dependency and security update PRs.
+# Dependabot opens PRs only; nothing merges without the owner's yes.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+    groups:
+      security-patches:
+        applies-to: security-updates
+        update-types: ["patch", "minor"]

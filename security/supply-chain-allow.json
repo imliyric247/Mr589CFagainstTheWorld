@@ -1,0 +1,12 @@
+{
+ "allow": [
+  {
+   "match": ".grok/",
+   "reason": "reviewed 2026-12-14: Grok builder skills (markdown, images, Python image/video helpers; only ffmpeg subprocess), no hooks, tasks or network calls"
+  },
+  {
+   "match": "Vite bound beyond localhost",
+   "reason": "live-preview contract (see vite.config.ts); OPEN DECISION for Ahza, keep behind the preview proxy only"
+  }
+ ]
+}

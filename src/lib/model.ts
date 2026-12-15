@@ -32,7 +32,7 @@ export const LINKED = {
   since: "2020",
   languages: ["Python", "JavaScript", "HTML"],
   bots: [
-    { name: "Choppy", note: "Solana price watcher" },
+    { name: "Choppy", note: "Coinbase price watcher" },
     { name: "Brez", note: "589 Academy" },
     { name: "Temporal", note: "Read-only snapshots" },
     { name: "Draconian", note: "Training system" },

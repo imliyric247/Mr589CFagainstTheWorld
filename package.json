@@ -18,7 +18,11 @@
     "check:auth": "node scripts/check-auth-invariant.mjs",
     "test": "node --test 'scripts/**/*.test.mjs' && node --experimental-strip-types --test src/lib/app-data/app-data.test.ts src/lib/app-data/readiness-schedule.test.ts src/lib/auth/gate-identity.test.ts src/lib/auth/sign-in-gate.test.ts src/lib/preview-path-prefix.test.ts",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "install:safe": "npm ci --ignore-scripts",
+    "check:supply-chain": "node scripts/supply-chain-check.mjs",
+    "audit:deps": "npm audit --omit=dev --audit-level=high",
+    "check:secrets": "node scripts/secret-scan.mjs ."
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.5.4",
@@ -51,7 +55,7 @@
     "@tanstack/react-table": "^8.21.0",
     "@tanstack/router-plugin": "^1.168.0",
     "@vitejs/plugin-react": "^5.2.0",
-    "better-auth": "~1.6.30",
+    "better-auth": "~1.7.30",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
@@ -76,7 +80,7 @@
     "tw-animate-css": "^1.3.4",
     "typescript": "^5.7.0",
     "vaul": "^1.1.2",
-    "vite": "^8.2.0",
+    "vite": "~8.3.8",
     "zod": "^4.4.0",
     "zustand": "^5.0.0"
   },
